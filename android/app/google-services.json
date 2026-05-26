@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "274290144064",
+    "project_id": "nucems-e9c96",
+    "storage_bucket": "nucems-e9c96.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:274290144064:android:404bdbefbda09ac66b40a5",
+        "android_client_info": {
+          "package_name": "com.example.nucems_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2nDj1OUSahr8TwdPrSok1ql8IUXFLCdY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
